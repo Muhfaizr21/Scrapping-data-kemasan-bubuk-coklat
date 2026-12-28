@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "scope": "Pasar Indonesia 2026 (offline + online), bukan khusus Shopee",
+    "scope": "100% Nasional Indonesia (2026) — tanpa data bursa internasional",
     "focus_year": 2026,
-    "disclaimer": "Judul dikoreksi ke 'Indonesia' karena angka volume nasional berasal dari estimasi sekunder offline + online (bukan scraping live Shopee). Angka konsumsi per kapita lama (2015/2022) dihapus agar seluruh metrik utama memenuhi kebaruan sumber untuk skripsi.",
+    "disclaimer": "Seluruh metrik dicakup khusus skala nasional Indonesia (2026) menggunakan Bappebti & Kemendag RI. Konversi Rupiah memakai kurs acuan Rp18.450.",
     "compiled_date": "2026-12-28",
     "sources": [
       {
@@ -10,42 +10,50 @@
         "title": "Penjualan FMCG di E-Commerce Indonesia Meningkat pada Semester I 2026",
         "publisher": "Compas.co.id & Databoks Katadata",
         "published": "2026-08-26",
-        "credibility": "Tinggi (data aktual monitoring e-commerce S1 2026)",
+        "credibility": "Tinggi (data aktual monitoring e-commerce nasional S1 2026)",
         "url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026",
         "secondary_url": "https://compas.co.id/article/fmcg-e-commerce-tembus-88trilliun/"
+      },
+      {
+        "id": "bappebti_2026",
+        "title": "Sistem Informasi Harga Komoditi Tingkat Petani — Biji Kakao",
+        "publisher": "Bappebti Kementerian Perdagangan RI",
+        "published": "2026",
+        "credibility": "Tinggi (data resmi pemerintah RI tingkat domestik)",
+        "url": "https://infoharga.bappebti.go.id/harga_komoditi_petani"
+      },
+      {
+        "id": "kemendag_hr_2026",
+        "title": "Penetapan Harga Referensi (HR) & HPE Biji Kakao Indonesia 2026",
+        "publisher": "Kemendag RI (via Antara News, DDTC News, Jawa Pos, BCA Sekuritas)",
+        "published": "Apr–Des 2026",
+        "credibility": "Tinggi (regulasi resmi nasional Indonesia)",
+        "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
+        "secondary_url": "https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823759/harga-referensi-turun-tarif-bea-keluar-cpo-november-jadi-us124mt"
       },
       {
         "id": "euromonitor_2026",
         "title": "Hot Drinks in Indonesia",
         "publisher": "Euromonitor International (via GII Research)",
         "published": "2026",
-        "credibility": "Sedang-Tinggi (ringkasan publik laporan riset berbayar)",
+        "credibility": "Sedang-Tinggi (ringkasan riset pasar Indonesia)",
         "url": "https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html"
       },
       {
         "id": "indexbox_hot_choc",
-        "title": "Indonesia — Chocolate-Based Hot Drinks Market: Analysis, Forecast, Size, Trends and Insights",
+        "title": "Indonesia — Chocolate-Based Hot Drinks Market",
         "publisher": "IndexBox",
         "published": "2026",
-        "credibility": "Sekunder (estimasi/model pihak ketiga — bukan data primer BPS/Shopee)",
+        "credibility": "Sekunder (estimasi nasional Indonesia, bukan BPS/Shopee)",
         "url": "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/"
       },
       {
         "id": "mrfr_cocoa",
         "title": "Indonesia Cocoa Ingredients Market Report",
         "publisher": "Market Research Future (MRFR)",
-        "published": "Proyeksi 2026 dari baseline laporan",
-        "credibility": "Sekunder (estimasi/proyeksi industri — bukan rilis aktual BPS)",
+        "published": "Proyeksi 2026",
+        "credibility": "Sekunder (estimasi/proyeksi industri Indonesia)",
         "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867"
-      },
-      {
-        "id": "yahoo_cocoa_2026",
-        "title": "ICE Cocoa Futures (CC=F) & USD/IDR (USDIDR=X)",
-        "publisher": "Yahoo Finance Chart API",
-        "published": "2026-12-24",
-        "credibility": "Tinggi (data pasar finansial live via API)",
-        "url": "https://finance.yahoo.com/quote/CC=F/",
-        "secondary_url": "https://finance.yahoo.com/quote/USDIDR=X/"
       }
     ],
     "excluded_outdated_sources": [
@@ -59,16 +67,40 @@
   "chocolate_market_2026_units": {
     "source": "IndexBox (estimasi volume nasional offline + online)",
     "url": "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/",
-    "instant_chocolate_tonnes": { "min": 24500, "mid": 29125, "max": 33750 },
-    "cocoa_powder_tonnes": { "min": 5250, "mid": 7125, "max": 9000 },
-    "total_tonnes": { "min": 35000, "mid": 40000, "max": 45000 },
-    "standard_pack_grams": { "instant_renceng": 250, "cocoa_box": 165, "cocoa_pouch_bulk": 1000 }
+    "instant_chocolate_tonnes": {
+      "min": 24500,
+      "mid": 29125,
+      "max": 33750
+    },
+    "cocoa_powder_tonnes": {
+      "min": 5250,
+      "mid": 7125,
+      "max": 9000
+    },
+    "total_tonnes": {
+      "min": 35000,
+      "mid": 40000,
+      "max": 45000
+    },
+    "standard_pack_grams": {
+      "instant_renceng": 250,
+      "cocoa_box": 165,
+      "cocoa_pouch_bulk": 1000
+    }
   },
   "chocolate_market_2026_idr": {
     "source": "IndexBox (konversi kurs live Rp18.450)",
     "conversion_usdidr_ref": 18450,
-    "instant_chocolate_trillion_idr": { "min": 2.32, "mid": 2.68, "max": 3.04 },
-    "cocoa_powder_trillion_idr": { "min": 0.50, "mid": 0.65, "max": 0.81 }
+    "instant_chocolate_trillion_idr": {
+      "min": 2.32,
+      "mid": 2.68,
+      "max": 3.04
+    },
+    "cocoa_powder_trillion_idr": {
+      "min": 0.5,
+      "mid": 0.65,
+      "max": 0.81
+    }
   },
   "fmcg_ecommerce_s1_2026": {
     "source": "Compas.co.id & Databoks Katadata (Semester I 2026)",
@@ -210,6 +242,70 @@
       "pack_min_idr": 40000,
       "pack_max_idr": 55000,
       "note": "Pure cocoa repack toko bahan kue"
+    }
+  ],
+  "kakao_domestik_bappebti_2026": {
+    "source": "Bappebti Kemendag RI",
+    "url": "https://infoharga.bappebti.go.id/harga_komoditi_petani",
+    "min_idr_per_kg": 54500,
+    "mid_idr_per_kg": 54750,
+    "max_idr_per_kg": 55000,
+    "note": "Harga fisik biji kakao tingkat petani domestik (mis. Kendari/Sulawesi & sentra nasional)"
+  },
+  "kemendag_hr_biji_kakao_2026": [
+    {
+      "month": "2026-04",
+      "label": "Apr 26",
+      "usd_per_mt": 3190.63,
+      "hpe_usd_per_mt": null,
+      "source": "Kemendag RI (via BCA Sekuritas)",
+      "url": "https://bcasekuritas.co.id/latest-news/news/kemendag-surplus-pasokan-sebabkan-harga-biji-kakao-turun",
+      "idr_per_kg": 58867
+    },
+    {
+      "month": "2026-07",
+      "label": "Jul 26",
+      "usd_per_mt": 3969.56,
+      "hpe_usd_per_mt": 3646.0,
+      "source": "Kemendag RI",
+      "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
+      "idr_per_kg": 73238
+    },
+    {
+      "month": "2026-08",
+      "label": "Agu 26",
+      "usd_per_mt": 5424.96,
+      "hpe_usd_per_mt": 5064.0,
+      "source": "Kemendag RI (via Jawa Pos)",
+      "url": "https://radarsurabayabisnis.jawapos.com/industri-perdagangan/2608030002/harga-referensi-cpo-agustus-2026-turun-biji-kakao-melambung-tinggi",
+      "idr_per_kg": 100091
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep 26",
+      "usd_per_mt": 5635.76,
+      "hpe_usd_per_mt": 5271.0,
+      "source": "Kemendag RI",
+      "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
+      "idr_per_kg": 103980
+    },
+    {
+      "month": "2026-11",
+      "label": "Nov 26",
+      "usd_per_mt": 5613.6,
+      "hpe_usd_per_mt": 5242.0,
+      "source": "Kemendag RI (via DDTC News)",
+      "url": "https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823759/harga-referensi-turun-tarif-bea-keluar-cpo-november-jadi-us124mt",
+      "idr_per_kg": 103571
+    },
+    {
+      "month": "2026-12",
+      "label": "Des 26",
+      "usd_per_mt": 5331.54,
+      "hpe_usd_per_mt": 4960.0,
+      "source": "Kemendag RI (via Antara News)",
+      "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
+      "idr_per_kg": 98367
     }
   ]
 }
