@@ -1,10 +1,10 @@
-﻿bulan,tanggal_bursa,harga_rp_per_kg,harga_usd_per_ton,kurs_usdidr,sumber
-2026-01,2026-01-01,69799,4165.0,16758.4,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-04,2026-04-01,62249,3494.0,17816.0,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-05,2026-05-01,70320,3923.0,17925.0,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-06,2026-06-01,90237,5002.0,18040.1,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-07,2026-07-01,95791,5397.0,17749.0,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-08,2026-08-01,117947,6650.0,17736.4,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-09,2026-09-01,97183,5367.0,18107.5,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-10,2026-10-01,98740,5453.0,18107.5,Yahoo Finance Chart API (CC=F + USDIDR=X)
-2026-12,2026-12-24,106567,5776.0,18450.0,Yahoo Finance Chart API (CC=F + USDIDR=X)
+﻿bulan,tanggal_bursa,harga_rp_per_kg,harga_usd_per_ton,kurs_usdidr,status_kredibilitas,sumber,url_sumber
+2026-01,2026-01-01,69799,4165.0,16758.4,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-04,2026-04-01,62249,3494.0,17816.0,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-05,2026-05-01,70320,3923.0,17925.0,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-06,2026-06-01,90237,5002.0,18040.1,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-07,2026-07-01,95791,5397.0,17749.0,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-08,2026-08-01,117947,6650.0,17736.4,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-09,2026-09-01,97183,5367.0,18107.5,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-10,2026-10-01,98740,5453.0,18107.5,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/
+2026-12,2026-12-24,106567,5776.0,18450.0,data_api_finansial_live,Yahoo Finance Chart API (CC=F + USDIDR=X),https://finance.yahoo.com/quote/CC=F/

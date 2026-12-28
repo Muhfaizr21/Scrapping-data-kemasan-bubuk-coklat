@@ -1,88 +1,95 @@
 {
   "metadata": {
+    "scope": "Pasar Indonesia 2026 (offline + online), bukan khusus Shopee",
     "focus_year": 2026,
-    "disclaimer": "Fokus khusus tahun 2026 dalam satuan jumlah (Rupiah / kg), hanya Coklat Instan vs Coklat Bubuk (bukan susu). Angka Rupiah pasar global dikonversi dari USD dengan kurs live Rp18.450.",
+    "disclaimer": "Judul dikoreksi ke 'Indonesia' karena angka volume nasional berasal dari estimasi sekunder offline + online (bukan scraping live Shopee). Angka konsumsi per kapita lama (2015/2022) dihapus agar seluruh metrik utama memenuhi kebaruan sumber untuk skripsi.",
     "compiled_date": "2026-12-28",
     "sources": [
       {
-        "id": "indexbox_2026",
-        "name": "IndexBox (estimasi pasar minuman cokelat Indonesia 2026)",
-        "period": "2026",
-        "scope": "Nilai pasar Coklat Instan & Coklat Bubuk (konversi Rupiah @Rp18.450)"
-      },
-      {
-        "id": "compas_s1_2026",
-        "name": "Compas.co.id via Katadata",
-        "period": "Semester I 2026",
-        "scope": "Nilai transaksi FMCG & F&B e-commerce Indonesia (Shopee memimpin)"
+        "id": "compas_katadata_s1_2026",
+        "title": "Penjualan FMCG di E-Commerce Indonesia Meningkat pada Semester I 2026",
+        "publisher": "Compas.co.id & Databoks Katadata",
+        "published": "2026-08-26",
+        "credibility": "Tinggi (data aktual monitoring e-commerce S1 2026)",
+        "url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026",
+        "secondary_url": "https://compas.co.id/article/fmcg-e-commerce-tembus-88trilliun/"
       },
       {
         "id": "euromonitor_2026",
-        "name": "Euromonitor International",
-        "period": "Proyeksi 2026",
-        "scope": "Nilai ritel minuman panas nasional (semua rasa)"
+        "title": "Hot Drinks in Indonesia",
+        "publisher": "Euromonitor International (via GII Research)",
+        "published": "2026",
+        "credibility": "Sedang-Tinggi (ringkasan publik laporan riset berbayar)",
+        "url": "https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html"
       },
       {
-        "id": "mrfr_2026",
-        "name": "Market Research Future",
-        "period": "Proyeksi 2026",
-        "scope": "Nilai pasar cocoa ingredients Indonesia (incl. cocoa powder)"
+        "id": "indexbox_hot_choc",
+        "title": "Indonesia — Chocolate-Based Hot Drinks Market: Analysis, Forecast, Size, Trends and Insights",
+        "publisher": "IndexBox",
+        "published": "2026",
+        "credibility": "Sekunder (estimasi/model pihak ketiga — bukan data primer BPS/Shopee)",
+        "url": "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/"
+      },
+      {
+        "id": "mrfr_cocoa",
+        "title": "Indonesia Cocoa Ingredients Market Report",
+        "publisher": "Market Research Future (MRFR)",
+        "published": "Proyeksi 2026 dari baseline laporan",
+        "credibility": "Sekunder (estimasi/proyeksi industri — bukan rilis aktual BPS)",
+        "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867"
       },
       {
         "id": "yahoo_cocoa_2026",
-        "name": "Yahoo Finance Chart API (CC=F + USDIDR=X)",
-        "period": "Jan - Des 2026",
-        "scope": "Harga bahan baku biji kakao global (Rp/kg)"
-      },
+        "title": "ICE Cocoa Futures (CC=F) & USD/IDR (USDIDR=X)",
+        "publisher": "Yahoo Finance Chart API",
+        "published": "2026-12-24",
+        "credibility": "Tinggi (data pasar finansial live via API)",
+        "url": "https://finance.yahoo.com/quote/CC=F/",
+        "secondary_url": "https://finance.yahoo.com/quote/USDIDR=X/"
+      }
+    ],
+    "excluded_outdated_sources": [
       {
-        "id": "kemenperin_bps",
-        "name": "Kemenperin / BPS",
-        "period": "Acuan 2026",
-        "scope": "Konsumsi cokelat domestik per kapita (kg/orang/tahun)"
-      },
-      {
-        "id": "shopee_price_2026",
-        "name": "Rentang harga listing publik Shopee Indonesia",
-        "period": "2026",
-        "scope": "Coklat Instan & Coklat Bubuk Murni (non-susu)"
+        "reason": "Dikeluarkan dari tabel 2026 karena terbitan >5 tahun (tidak memenuhi kebaruan referensi skripsi)",
+        "title": "Menperin: Konsumsi Cokelat Orang RI Rendah, Hanya 0,5 Kg/Kapita/Tahun (17 Sep 2015)",
+        "url": "https://finance.detik.com/industri/d-3021425/menperin-konsumsi-cokelat-orang-ri-rendah-hanya-0-5-kg-kapita-tahun"
       }
     ]
   },
   "chocolate_market_2026_units": {
-    "source": "IndexBox (estimasi volume pasar minuman cokelat nasional Indonesia)",
-    "note": "Angka unit kemasan dihitung sebagai estimasi turunan dari tonase dibagi berat kemasan ritel umum Shopee (bukan hitungan kasir live Shopee).",
+    "source": "IndexBox (estimasi volume nasional offline + online)",
+    "url": "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/",
     "instant_chocolate_tonnes": { "min": 24500, "mid": 29125, "max": 33750 },
     "cocoa_powder_tonnes": { "min": 5250, "mid": 7125, "max": 9000 },
+    "total_tonnes": { "min": 35000, "mid": 40000, "max": 45000 },
     "standard_pack_grams": { "instant_renceng": 250, "cocoa_box": 165, "cocoa_pouch_bulk": 1000 }
   },
   "chocolate_market_2026_idr": {
-    "source": "IndexBox 2026 (konversi kurs live Rp18.450)",
+    "source": "IndexBox (konversi kurs live Rp18.450)",
     "conversion_usdidr_ref": 18450,
     "instant_chocolate_trillion_idr": { "min": 2.32, "mid": 2.68, "max": 3.04 },
     "cocoa_powder_trillion_idr": { "min": 0.50, "mid": 0.65, "max": 0.81 }
   },
   "fmcg_ecommerce_s1_2026": {
-    "source": "Compas.co.id via Katadata (Semester I 2026)",
+    "source": "Compas.co.id & Databoks Katadata (Semester I 2026)",
+    "url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026",
     "total_fmcg_trillion_idr": 88.4,
     "fnb_trillion_idr": 20.6,
     "other_fmcg_trillion_idr": 67.8,
     "leader_platform": "Shopee"
   },
   "hot_drinks_market_2026": {
-    "source": "Euromonitor International (proyeksi 2026)",
+    "source": "Euromonitor International (via GII Research, proyeksi 2026)",
+    "url": "https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html",
     "value_trillion_idr": 110.1
   },
   "cocoa_ingredients_2026_projected": {
-    "source": "Market Research Future (proyeksi 2026, incl. cocoa powder)",
+    "source": "Market Research Future (proyeksi CAGR 2,83% dari baseline laporan)",
+    "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867",
     "value_usd_m": 224.77,
     "value_trillion_idr": 4.15,
     "conversion_usdidr_ref": 18450
   },
-  "per_capita_consumption_kg": [
-    { "region": "Indonesia", "kg_min": 0.3, "kg_max": 0.5, "source": "Kemenperin / BPS" },
-    { "region": "Malaysia / Singapura", "kg_min": 1.0, "kg_max": 1.0, "source": "Referensi regional" },
-    { "region": "Eropa (rata-rata)", "kg_min": 8.0, "kg_max": 8.0, "source": "Referensi global" }
-  ],
   "shopee_price_benchmarks": [
     {
       "brand": "Chocolatos Drink",
@@ -92,7 +99,7 @@
       "servings": 10,
       "pack_min_idr": 16000,
       "pack_max_idr": 31000,
-      "note": "Siap seduh (gula + krimer + kakao)"
+      "note": "Sampel listing publik Shopee Indonesia 2026"
     },
     {
       "brand": "Delfi Hot Cocoa 3in1",
@@ -102,7 +109,7 @@
       "servings": 10,
       "pack_min_idr": 22000,
       "pack_max_idr": 40000,
-      "note": "Basis satuan Rp2.500-Rp4.000 / pack 5-10 sachet"
+      "note": "Sampel listing publik Shopee Indonesia 2026"
     },
     {
       "brand": "Beng-Beng Drink",
@@ -112,7 +119,7 @@
       "servings": 10,
       "pack_min_idr": 27000,
       "pack_max_idr": 35000,
-      "note": "Siap seduh instan sachet"
+      "note": "Sampel listing publik Shopee Indonesia 2026"
     },
     {
       "brand": "Cadbury Hot Chocolate 3in1",
@@ -122,7 +129,7 @@
       "servings": 14,
       "pack_min_idr": 55000,
       "pack_max_idr": 85000,
-      "note": "Premix 3in1; impor/distributor lokal"
+      "note": "Sampel listing publik Shopee Indonesia 2026"
     },
     {
       "brand": "Van Houten Drinking Choc.",
@@ -132,7 +139,7 @@
       "servings": 33,
       "pack_min_idr": 110000,
       "pack_max_idr": 145000,
-      "note": "Siap seduh manis; asumsi ±33 porsi @30 g"
+      "note": "Siap seduh manis; ±33 porsi @30 g"
     },
     {
       "brand": "Javaland Choco Regular",

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Coklat Instan vs Coklat Bubuk 2026 — Shopee Indonesia</title>
+  <title>Coklat Instan vs Coklat Bubuk di Indonesia (2026)</title>
 <style>
     :root {
       color-scheme: light;
@@ -31,6 +31,7 @@
       --chart-5: #7d6f63;
       --chart-6: #7c4d8f;
     }
+
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
         color-scheme: dark;
@@ -59,6 +60,7 @@
         --chart-6: #b388c9;
       }
     }
+
     :root[data-theme="dark"] {
       color-scheme: dark;
       --background: #14110f;
@@ -85,7 +87,13 @@
       --chart-5: #a09285;
       --chart-6: #b388c9;
     }
-    *, *::before, *::after { box-sizing: border-box; }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
       font-size: 14px;
@@ -215,24 +223,67 @@
     tr.hover\:bg-\[var\(--background\)\]:hover { background-color: var(--background); }
     label.hover\:border-\[var\(--primary\)\]:hover { border-color: var(--primary); }
     @media (min-width: 640px) {
-      .sm\:px-6 { padding-left: 24px; padding-right: 24px; }
-      .sm\:py-6 { padding-top: 24px; padding-bottom: 24px; }
-      .sm\:text-2xl { font-size: 24px; }
-      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .sm\:flex-row { flex-direction: row; }
-      .sm\:w-44 { width: 11rem; }
-      .sm\:w-52 { width: 13rem; }
+      .sm\:px-6 {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .sm\:py-6 {
+        padding-top: 24px;
+        padding-bottom: 24px;
+      }
+
+      .sm\:text-2xl {
+        font-size: 24px;
+      }
+
+      .sm\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .sm\:flex-row {
+        flex-direction: row;
+      }
+
+      .sm\:w-44 {
+        width: 11rem;
+      }
+
+      .sm\:w-52 {
+        width: 13rem;
+      }
     }
+
     @media (min-width: 768px) {
-      .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .md\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
     }
+
     @media (min-width: 1024px) {
-      .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .lg\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-      .lg\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-      .lg\:col-span-2 { grid-column: span 2 / span 2; }
-      .lg\:col-span-3 { grid-column: span 3 / span 3; }
-      .lg\:flex-col { flex-direction: column; }
+      .lg\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .lg\:grid-cols-5 {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+      }
+
+      .lg\:col-span-2 {
+        grid-column: span 2 / span 2;
+      }
+
+      .lg\:col-span-3 {
+        grid-column: span 3 / span 3;
+      }
+
+      .lg\:flex-col {
+        flex-direction: column;
+      }
     }
   </style>
   <style>
@@ -279,10 +330,10 @@
             </span>
           </div>
           <h1 class="text-xl sm:text-2xl font-semibold tracking-tight text-[var(--foreground)]">
-            Coklat Instan vs Coklat Bubuk di Shopee (2026)
+            Coklat Instan vs Coklat Bubuk di Indonesia (2026)
           </h1>
           <p class="text-sm text-[var(--muted-foreground)] max-w-3xl">
-            Data keseluruhan kategori tahun 2026 dalam satuan jumlah (Rupiah dan kg), hanya Coklat Instan dan Coklat Bubuk (bukan susu). Dilengkapi grafik tren harga kakao 2026 live (Yahoo Finance API), perbandingan harga Shopee 2026, serta impor CSV/JSON.
+            Data sekunder pasar Indonesia 2026 (offline + online) — hanya Coklat Instan dan Coklat Bubuk non-susu. Tab 3 memuat sampel harga ritel daring, Tab 4 mengolah data primer CSV/JSON, dan Tab 5 memuat Daftar Pustaka lengkap untuk skripsi.
           </p>
         </div>
         <div class="flex flex-wrap items-center gap-2 shrink-0">
@@ -293,7 +344,7 @@
             Refresh API Kakao
           </button>
           <button id="jumpImportBtn" type="button" class="focus-ring min-h-[44px] px-4 py-2 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer">
-            API Shopee / Import CSV
+            Import Data Primer CSV
           </button>
         </div>
       </div>
@@ -302,8 +353,8 @@
       <div class="flex items-start gap-2.5 px-3.5 py-2.5 rounded-lg bg-[var(--card)] border border-[var(--card-border)] text-xs text-[var(--muted-foreground)]">
         <span class="inline-flex items-center justify-center w-5 h-5 rounded-full border border-[var(--warning)] text-[var(--warning)] font-semibold shrink-0 mt-0.5">!</span>
         <p class="leading-relaxed">
-          <strong class="text-[var(--foreground)]">Status API realtime:</strong>
-          Yahoo Finance (<code class="font-mono text-[var(--code-foreground)]">CC=F</code> + <code class="font-mono text-[var(--code-foreground)]">USDIDR=X</code>) aktif gratis tanpa key untuk harga bahan baku 2026. Shopee tidak menyediakan API publik gratis untuk angka unit terjual kompetitor — untuk angka unit terjual per produk 2026, pakai konektor <code class="font-mono">APIFY_TOKEN</code> / <code class="font-mono">RAPIDAPI_KEY</code> lewat <code class="font-mono">server.py</code> atau unggah CSV/JSON di Tab 4.
+          <strong class="text-[var(--foreground)]">Kredibilitas &amp; batas data:</strong>
+          Judul disesuaikan menjadi <strong class="text-[var(--foreground)]">"di Indonesia (2026)"</strong> karena volume nasional berasal dari riset sekunder agregat (offline + online), bukan hasil <em>scraping</em> Shopee. Angka konsumsi per kapita lama (terbitan 2015) sudah dihapus agar memenuhi kebaruan referensi skripsi. Rincian URL sumber ada di tab <strong class="text-[var(--foreground)]">Sumber &amp; Daftar Pustaka</strong>.
         </p>
       </div>
     </header>
@@ -320,15 +371,18 @@
         Harga: Instan vs Bubuk
       </button>
       <button role="tab" id="tab-btn-import" data-tab="import" aria-selected="false" aria-controls="panel-import" type="button" class="tab-btn focus-ring min-h-[44px] px-4 py-2 rounded-lg text-xs font-medium cursor-pointer transition">
-        API Shopee &amp; Import CSV
+        Data Primer &amp; Import CSV
+      </button>
+      <button role="tab" id="tab-btn-sources" data-tab="sources" aria-selected="false" aria-controls="panel-sources" type="button" class="tab-btn focus-ring min-h-[44px] px-4 py-2 rounded-lg text-xs font-medium cursor-pointer transition">
+        Sumber &amp; Daftar Pustaka
       </button>
     </nav>
 
     <!-- PANEL 1: DATA PEMBELIAN 2026 -->
     <section id="panel-overview" role="tabpanel" aria-labelledby="tab-btn-overview" class="space-y-4">
-      <div id="kpiGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+            <div id="kpiGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
 
-      <!-- Direct CSV Downloads for Friends / Vercel -->
+      <!-- Direct CSV Downloads -->
       <div class="flex flex-wrap items-center justify-between gap-2.5 px-3.5 py-2.5 rounded-xl bg-[var(--card)] border border-[var(--card-border)]">
         <span class="text-xs font-medium text-[var(--foreground)]">Download CSV (2026):</span>
         <div class="flex flex-wrap items-center gap-2">
@@ -369,8 +423,8 @@
 
         <article class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3 min-w-0">
           <div>
-            <h2 class="text-sm font-semibold text-[var(--foreground)]">Konsumsi &amp; Konteks Pasar 2026</h2>
-            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Kemenperin/BPS (kg per orang) &amp; konteks total nilai terjual (Compas, Euromonitor, MRFR)</p>
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">Konteks Pasar &amp; Kredibilitas Sumber (2026)</h2>
+            <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Compas/Katadata S1 2026, Euromonitor 2026, &amp; proyeksi MRFR (dengan status sumber)</p>
           </div>
           <div id="macro2026Host" class="space-y-3"></div>
         </article>
@@ -621,9 +675,27 @@
       </div>
     </section>
 
+    <!-- PANEL 5: SUMBER & DAFTAR PUSTAKA -->
+    <section id="panel-sources" role="tabpanel" aria-labelledby="tab-btn-sources" class="hidden space-y-4">
+      <article class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div>
+          <h2 class="text-sm font-semibold text-[var(--foreground)]">Daftar Pustaka &amp; Status Kredibilitas Sumber (Untuk Skripsi)</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">Semua tautan mengarah langsung ke publikasi penerbit asli (bukan tautan pengalihan). Pisahkan sumber aktual vs estimasi sekunder saat menulis Bab III &amp; IV.</p>
+        </div>
+        <div id="sourcesList" class="space-y-2.5"></div>
+      </article>
+      <article class="bg-[var(--card)] border border-[var(--card-border)] rounded-xl p-4 space-y-2 text-xs text-[var(--muted-foreground)] leading-relaxed">
+        <h3 class="text-sm font-semibold text-[var(--foreground)]">Panduan Metodologi agar Aman di Sidang Skripsi</h3>
+        <p><strong class="text-[var(--foreground)]">1. Sumber yang paling kuat untuk dikutip langsung:</strong> Compas.co.id &amp; Databoks Katadata (26 Agustus 2026) untuk total GMV e-commerce FMCG/F&amp;B S1 2026, serta Yahoo Finance (`CC=F` &amp; `USDIDR=X`) untuk deret waktu harga bahan baku kakao 2026.</p>
+        <p><strong class="text-[var(--foreground)]">2. Sumber estimasi sekunder (wajib disebut batasannya):</strong> IndexBox &amp; MRFR adalah ringkasan riset pasar pihak ketiga berbayar — tulis jelas sebagai "estimasi sekunder pasar nasional", bukan data sensus BPS dan bukan data transaksi Shopee.</p>
+        <p><strong class="text-[var(--foreground)]">3. Data lama yang sengaja dikeluarkan:</strong> Angka konsumsi cokelat `0,5 kg/kapita/tahun` dari pemberitaan Kemenperin/detikFinance (17 September 2015) tidak ditampilkan pada tabel 2026 karena sudah berusia &gt;5 tahun.</p>
+        <p><strong class="text-[var(--foreground)]">4. Rekomendasi penguatan bab hasil:</strong> Untuk klaim tingkat pembelian per kemasan/SKU di Shopee, lakukan observasi primer bertanggal (catat `title, price, sold, scraped_at` minimal 2–4 minggu) atau gunakan laporan berlisensi, lalu olah hasilnya lewat Tab 4.</p>
+      </article>
+    </section>
+
     <footer class="pt-3 border-t border-[var(--border)] text-xs text-[var(--muted-foreground)] flex flex-wrap justify-between gap-2">
-      <span>Sumber 2026: IndexBox 2026, Compas.co.id / Katadata S1 2026, Euromonitor 2026, MRFR (proyeksi 2026), Kemenperin/BPS, Yahoo Finance live (2026).</span>
-      <span>Disusun 28 Desember 2026 · Fokus khusus 2026 (non-susu).</span>
+      <span>Sumber: Compas/Katadata S1 2026, Euromonitor (GII Research), IndexBox, MRFR, Yahoo Finance API (CC=F + USDIDR=X).</span>
+      <span>Disusun 28 Desember 2026 · Non-susu · Cek Tab Sumber &amp; Daftar Pustaka.</span>
     </footer>
   </div>
 
@@ -650,10 +722,51 @@
       };
 
       const PUBLIC_DATA = {
-        perCapitaKg: [
-          { region: "Indonesia", label: "0,3–0,5 kg / orang", pct: 6 },
-          { region: "Malaysia / Singapura", label: "±1,0 kg / orang", pct: 12.5 },
-          { region: "Eropa (rata-rata)", label: ">8,0 kg / orang", pct: 100 },
+        sources: [
+          {
+            badge: "Tinggi · Aktual S1 2026",
+            badgeColor: "--success",
+            title: "Penjualan FMCG di E-Commerce Indonesia Meningkat pada Semester I 2026",
+            publisher: "Compas.co.id & Databoks Katadata (26 Agustus 2026)",
+            usedFor: "Total GMV FMCG e-commerce S1 2026 (Rp88,4 T), F&B (Rp20,6 T), dan posisi Shopee sebagai pemimpin.",
+            url: "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026",
+            url2: "https://compas.co.id/article/fmcg-e-commerce-tembus-88trilliun/",
+            url2Label: "Rilis Compas.co.id",
+          },
+          {
+            badge: "Tinggi · API Live 2026",
+            badgeColor: "--success",
+            title: "ICE Cocoa Futures (CC=F) & Kurs USD/IDR (USDIDR=X)",
+            publisher: "Yahoo Finance Chart API (data pasar terakhir 24 Desember 2026)",
+            usedFor: "Tren harga bahan baku kakao global Jan–Des 2026 dalam Rp/kg dan kurs konversi Rp18.450.",
+            url: "https://finance.yahoo.com/quote/CC=F/",
+            url2: "https://finance.yahoo.com/quote/USDIDR=X/",
+            url2Label: "Kurs USD/IDR",
+          },
+          {
+            badge: "Sedang-Tinggi · Ringkasan Riset",
+            badgeColor: "--chart-2",
+            title: "Hot Drinks in Indonesia",
+            publisher: "Euromonitor International via GII Research (proyeksi 2026)",
+            usedFor: "Konteks ritel minuman panas nasional 2026 (Rp110,1 T — seluruh rasa kopi, teh, cokelat).",
+            url: "https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html",
+          },
+          {
+            badge: "Sekunder · Estimasi Industri",
+            badgeColor: "--warning",
+            title: "Indonesia — Chocolate-Based Hot Drinks Market",
+            publisher: "IndexBox (estimasi nasional offline + online)",
+            usedFor: "Skala volume nasional (35.000–45.000 ton) & porsi Coklat Instan vs Coklat Bubuk. Konversi kemasan merupakan hitungan turunan penulis.",
+            url: "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/",
+          },
+          {
+            badge: "Sekunder · Proyeksi Industri",
+            badgeColor: "--warning",
+            title: "Indonesia Cocoa Ingredients Market Report",
+            publisher: "Market Research Future / MRFR",
+            usedFor: "Proyeksi 2026 pasar bahan baku kakao industri (±Rp4,15 T, termasuk cocoa powder/butter/liquor/cake).",
+            url: "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867",
+          },
         ],
         prices: [
           { brand: "Chocolatos Drink", category: "instan", pack: "1 renceng (10x25–26 g)", grams: 255, servings: 10, packMin: 16000, packMax: 31000, note: "Siap seduh (gula + krimer + kakao)" },
@@ -828,6 +941,7 @@
         brands: document.getElementById("panel-brands"),
         pricing: document.getElementById("panel-pricing"),
         import: document.getElementById("panel-import"),
+        sources: document.getElementById("panel-sources"),
       };
       function switchTab(id) {
         state.activeTab = id;
@@ -905,9 +1019,9 @@
             accent: "--chart-3",
           },
           {
-            label: "Konsumsi Indonesia / Orang",
-            val: "0,3–0,5 kg",
-            sub: "Per orang per tahun · Kemenperin / BPS",
+            label: "Kakao Live (Des 2026)",
+            val: fmtRp(latest.idr_per_kg) + "/kg",
+            sub: `Kurs USD/IDR ${fmtNum(fxRate)} · Yahoo API`,
             accent: "--chart-2",
           },
         ].forEach((k) => {
@@ -992,20 +1106,11 @@
           el("span", { className: "text-[var(--muted-foreground)]", textContent: "Cocoa Ingredients Terjual 2026 (proyeksi MRFR)" }),
           el("span", { className: "font-semibold tabular-nums text-[var(--foreground)]", textContent: fmtT(ing26T) }),
         ]));
-        const capWrap = el("div", { className: "space-y-1.5 pt-1" }, [
-          el("div", { className: "text-xs font-medium text-[var(--foreground)]", textContent: "Konsumsi Cokelat per Orang (Kemenperin / BPS)" }),
+        const capWrap = el("div", { className: "p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)] space-y-1.5 text-xs" }, [
+          el("div", { className: "font-medium text-[var(--foreground)]", textContent: "Catatan Metodologi Skripsi" }),
+          el("div", { className: "text-[var(--muted-foreground)] leading-relaxed", textContent: "Angka konsumsi per kapita lama (terbitan 2015) telah dihapus. Gunakan Compas/Katadata S1 2026 & Yahoo Finance API sebagai referensi utama; tandai IndexBox/MRFR sebagai estimasi sekunder nasional." }),
+          el("button", { type: "button", className: "focus-ring text-xs font-medium text-[var(--chart-2)] cursor-pointer", textContent: "Buka Daftar Pustaka & URL asli →", onClick: () => switchTab("sources") }),
         ]);
-        PUBLIC_DATA.perCapitaKg.forEach((c) => {
-          capWrap.appendChild(el("div", { className: "space-y-1" }, [
-            el("div", { className: "flex items-center justify-between text-xs" }, [
-              el("span", { className: c.region === "Indonesia" ? "font-medium text-[var(--foreground)]" : "text-[var(--muted-foreground)]", textContent: c.region }),
-              el("span", { className: "tabular-nums text-[var(--foreground)]", textContent: c.label }),
-            ]),
-            el("div", { className: "w-full h-2.5 rounded-full bg-[var(--background)] overflow-hidden border border-[var(--card-border)]" }, [
-              el("div", { className: "h-full rounded-full", style: `width: ${c.pct}%; background: ${c.region === "Indonesia" ? "var(--chart-1)" : "var(--muted-foreground)"}; opacity: ${c.region === "Indonesia" ? "1" : "0.45"};` }),
-            ]),
-          ]));
-        });
         mHost.appendChild(capWrap);
 
         // Cocoa 2026 toggle
@@ -1545,15 +1650,37 @@
       ["dragleave", "drop"].forEach((ev) => dz.addEventListener(ev, (e) => { e.preventDefault(); dz.style.borderColor = "var(--border)"; }));
       dz.addEventListener("drop", (e) => handleFile(e.dataTransfer?.files?.[0]));
 
+      function renderSources() {
+        const host = document.getElementById("sourcesList");
+        if (!host) return;
+        host.textContent = "";
+        PUBLIC_DATA.sources.forEach((s) => {
+          const links = [
+            el("a", { href: s.url, target: "_blank", rel: "noopener noreferrer", className: "focus-ring text-xs font-medium text-[var(--chart-2)] hover:opacity-90", textContent: "Buka sumber utama ↗" }),
+          ];
+          if (s.url2) links.push(el("a", { href: s.url2, target: "_blank", rel: "noopener noreferrer", className: "focus-ring text-xs font-medium text-[var(--chart-2)] hover:opacity-90", textContent: `${s.url2Label || "Sumber tambahan"} ↗` }));
+          host.appendChild(el("div", { className: "p-3.5 rounded-xl bg-[var(--background)] border border-[var(--card-border)] space-y-1.5" }, [
+            el("div", { className: "flex flex-wrap items-center justify-between gap-2" }, [
+              el("span", { className: "text-sm font-semibold text-[var(--foreground)]", textContent: s.title }),
+              el("span", { className: "text-xs px-2.5 py-0.5 rounded-full border border-[var(--card-border)] bg-[var(--card)] font-medium", style: `color: var(${s.badgeColor});`, textContent: s.badge }),
+            ]),
+            el("div", { className: "text-xs text-[var(--muted-foreground)]", textContent: s.publisher }),
+            el("div", { className: "text-xs text-[var(--foreground)]", textContent: s.usedFor }),
+            el("div", { className: "flex flex-wrap items-center gap-4 pt-1" }, links),
+          ]));
+        });
+      }
+
       function renderActiveTab() {
         if (state.activeTab === "overview") renderOverview();
         else if (state.activeTab === "pricing") renderPricing();
         else if (state.activeTab === "import") renderImport();
+        else if (state.activeTab === "sources") renderSources();
       }
 
       const themeBtn = document.getElementById("themeToggleBtn");
       function isDarkMode() {
-        const attr = document.getElementById("themeToggleBtn") ? document.documentElement.getAttribute("data-theme") : null;
+        const attr = document.documentElement.getAttribute("data-theme");
         if (attr) return attr === "dark";
         return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
       }

@@ -1,10 +1,9 @@
-﻿kategori,satuan,nilai_min,nilai_tengah,nilai_max,basis_kemasan,tipe_data,sumber,catatan
-Coklat Instan,ton,24500,29125,33750,Tonase nasional,proyeksi_nasional,IndexBox 2026,Offline + online nasional (bukan hitungan kasir Shopee)
-Coklat Instan,juta_kg,24.5,29.1,33.8,Kilogram nasional,proyeksi_nasional,IndexBox 2026,Konversi langsung ton x 1000
-Coklat Instan,juta_renceng,98.0,116.5,135.0,250 g / renceng (10 sachet @25 g),estimasi_turunan,IndexBox 2026 (turunan),"Tonase nasional / 0,25 kg"
-Coklat Bubuk,ton,5250,7125,9000,Tonase nasional,proyeksi_nasional,IndexBox 2026,Drinking chocolate & cocoa powder non-susu
-Coklat Bubuk,juta_kg,5.3,7.1,9.0,Kilogram nasional,proyeksi_nasional,IndexBox 2026,Konversi langsung ton x 1000
-Coklat Bubuk,juta_box,31.8,43.2,54.5,165 g / box ritel,estimasi_turunan,IndexBox 2026 (turunan),"Tonase nasional / 0,165 kg"
-Coklat Bubuk,juta_pouch,5.3,7.1,9.0,1 kg / pouch UMKM,estimasi_turunan,IndexBox 2026 (turunan),Tonase nasional / 1 kg
-Total Minuman Cokelat,ton,35000,40000,45000,Tonase nasional,proyeksi_nasional,IndexBox 2026,Total kategori minuman cokelat Indonesia
-Konsumsi Indonesia,kg_per_orang_per_tahun,0.3,0.4,0.5,Per kapita,acuan_nasional,Kemenperin / BPS,Rata-rata konsumsi domestik per orang
+﻿kategori,satuan,nilai_min,nilai_tengah,nilai_max,basis_kemasan,status_kredibilitas,sumber,url_sumber,catatan
+Coklat Instan,ton,24500,29125,33750,Tonase nasional,estimasi_sekunder_nasional,IndexBox (2026),https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,Offline + online Indonesia (bukan data primer Shopee)
+Coklat Instan,juta_kg,24.5,29.1,33.8,Kilogram nasional,estimasi_sekunder_nasional,IndexBox (2026),https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,Konversi langsung ton x 1000
+Coklat Instan,juta_renceng,98.0,116.5,135.0,250 g / renceng (10 sachet @25 g),estimasi_turunan_penulis,IndexBox (2026) / asumsi kemasan,https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,"Tonase nasional / 0,25 kg (bukan hitungan kasir)"
+Coklat Bubuk,ton,5250,7125,9000,Tonase nasional,estimasi_sekunder_nasional,IndexBox (2026),https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,Drinking chocolate & cocoa powder non-susu
+Coklat Bubuk,juta_kg,5.3,7.1,9.0,Kilogram nasional,estimasi_sekunder_nasional,IndexBox (2026),https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,Konversi langsung ton x 1000
+Coklat Bubuk,juta_box,31.8,43.2,54.5,165 g / box ritel,estimasi_turunan_penulis,IndexBox (2026) / asumsi kemasan,https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,"Tonase nasional / 0,165 kg (bukan hitungan kasir)"
+Coklat Bubuk,juta_pouch,5.3,7.1,9.0,1 kg / pouch UMKM,estimasi_turunan_penulis,IndexBox (2026) / asumsi kemasan,https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,Tonase nasional / 1 kg
+Total Minuman Cokelat,ton,35000,40000,45000,Tonase nasional,estimasi_sekunder_nasional,IndexBox (2026),https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/,Total kategori minuman cokelat Indonesia
