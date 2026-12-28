@@ -1,70 +1,62 @@
 {
   "metadata": {
-    "scope": "100% Nasional Indonesia (2026) — tanpa data bursa internasional",
-    "focus_year": 2026,
-    "disclaimer": "Seluruh metrik dicakup khusus skala nasional Indonesia (2026) menggunakan Bappebti & Kemendag RI. Konversi Rupiah memakai kurs acuan Rp18.450.",
-    "compiled_date": "2026-12-28",
+    "scope": "100% Nasional Indonesia — Tahun Penuh 2025 (Jan–Des 2025)",
+    "focus_year": 2025,
+    "jisdor_end_2025_idr": 16782,
+    "disclaimer": "Seluruh data difokuskan pada tahun penuh 2025 (Jan–Des 2025) skala nasional Indonesia. Konversi nilai USD ke Rupiah memakai JISDOR akhir 2025 BI (Rp16.782/USD).",
     "sources": [
       {
-        "id": "compas_katadata_s1_2026",
-        "title": "Penjualan FMCG di E-Commerce Indonesia Meningkat pada Semester I 2026",
-        "publisher": "Compas.co.id & Databoks Katadata",
-        "published": "2026-08-26",
-        "credibility": "Tinggi (data aktual monitoring e-commerce nasional S1 2026)",
-        "url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026",
-        "secondary_url": "https://compas.co.id/article/fmcg-e-commerce-tembus-88trilliun/"
+        "id": "kemendag_hr_2025",
+        "title": "Penetapan Harga Referensi (HR) Biji Kakao RI — 12 Bulan Penuh 2025",
+        "publisher": "Kementerian Perdagangan RI (Kepmendag bulanan)",
+        "published": "Jan–Des 2025",
+        "credibility": "Tinggi (regulasi resmi nasional 12 bulan lengkap)",
+        "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/keputusan-menteri-perdagangan-219-tahun-2025",
+        "secondary_url": "https://industri.kontan.co.id/news/harga-referensi-dan-harga-patokan-ekspor-biji-kakao-turun-6-pada-desember-2025"
       },
       {
-        "id": "bappebti_2026",
-        "title": "Sistem Informasi Harga Komoditi Tingkat Petani — Biji Kakao",
-        "publisher": "Bappebti Kementerian Perdagangan RI",
-        "published": "2026",
-        "credibility": "Tinggi (data resmi pemerintah RI tingkat domestik)",
-        "url": "https://infoharga.bappebti.go.id/harga_komoditi_petani"
+        "id": "kemenperin_grinding_2025",
+        "title": "Volume Pengolahan (Grinding) Kakao Nasional 2025 (422.176 ton)",
+        "publisher": "Kementerian Perindustrian RI (via GemaBisnis)",
+        "published": "2025",
+        "credibility": "Tinggi (data resmi Kemenperin RI)",
+        "url": "https://gemabisnis.com/indonesia-perkuat-posisi-sebagai-pusat-grinding-kakao-global/"
       },
       {
-        "id": "kemendag_hr_2026",
-        "title": "Penetapan Harga Referensi (HR) & HPE Biji Kakao Indonesia 2026",
-        "publisher": "Kemendag RI (via Antara News, DDTC News, Jawa Pos, BCA Sekuritas)",
-        "published": "Apr–Des 2026",
-        "credibility": "Tinggi (regulasi resmi nasional Indonesia)",
-        "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
-        "secondary_url": "https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823759/harga-referensi-turun-tarif-bea-keluar-cpo-november-jadi-us124mt"
+        "id": "compas_2025",
+        "title": "Kinerja FMCG & F&B E-Commerce Indonesia Sepanjang 2025",
+        "publisher": "Compas.co.id",
+        "published": "2025",
+        "credibility": "Tinggi (monitoring e-commerce nasional 2025)",
+        "url": "https://compas.co.id/"
       },
       {
-        "id": "euromonitor_2026",
-        "title": "Hot Drinks in Indonesia",
-        "publisher": "Euromonitor International (via GII Research)",
-        "published": "2026",
-        "credibility": "Sedang-Tinggi (ringkasan riset pasar Indonesia)",
-        "url": "https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html"
+        "id": "mrfr_2025",
+        "title": "Indonesia Cocoa Ingredients Market Report (Baseline Aktual 2025)",
+        "publisher": "Market Research Future (MRFR)",
+        "published": "2025",
+        "credibility": "Sekunder (estimasi industri Indonesia, bukan BPS)",
+        "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867"
       },
       {
-        "id": "indexbox_hot_choc",
+        "id": "indexbox_2025",
         "title": "Indonesia — Chocolate-Based Hot Drinks Market",
         "publisher": "IndexBox",
-        "published": "2026",
-        "credibility": "Sekunder (estimasi nasional Indonesia, bukan BPS/Shopee)",
+        "published": "2025",
+        "credibility": "Sekunder (estimasi nasional Indonesia, bukan data kasir Shopee)",
         "url": "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/"
       },
       {
-        "id": "mrfr_cocoa",
-        "title": "Indonesia Cocoa Ingredients Market Report",
-        "publisher": "Market Research Future (MRFR)",
-        "published": "Proyeksi 2026",
-        "credibility": "Sekunder (estimasi/proyeksi industri Indonesia)",
-        "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867"
-      }
-    ],
-    "excluded_outdated_sources": [
-      {
-        "reason": "Dikeluarkan dari tabel 2026 karena terbitan >5 tahun (tidak memenuhi kebaruan referensi skripsi)",
-        "title": "Menperin: Konsumsi Cokelat Orang RI Rendah, Hanya 0,5 Kg/Kapita/Tahun (17 Sep 2015)",
-        "url": "https://finance.detik.com/industri/d-3021425/menperin-konsumsi-cokelat-orang-ri-rendah-hanya-0-5-kg-kapita-tahun"
+        "id": "jisdor_2025",
+        "title": "Kurs JISDOR Akhir Tahun 2025 (Rp16.782/USD)",
+        "publisher": "Bank Indonesia (dirangkum StatsIndo)",
+        "published": "Des 2025",
+        "credibility": "Tinggi (kurs referensi resmi nasional)",
+        "url": "https://www.statsindo.com/data/ekonomi/kurs-rupiah/"
       }
     ]
   },
-  "chocolate_market_2026_units": {
+  "chocolate_market_2025_units": {
     "source": "IndexBox (estimasi volume nasional offline + online)",
     "url": "https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/",
     "instant_chocolate_tonnes": {
@@ -88,40 +80,137 @@
       "cocoa_pouch_bulk": 1000
     }
   },
-  "chocolate_market_2026_idr": {
-    "source": "IndexBox (konversi kurs live Rp18.450)",
-    "conversion_usdidr_ref": 18450,
+  "chocolate_market_2025_idr": {
+    "conversion_usdidr_jisdor_2025": 16782,
     "instant_chocolate_trillion_idr": {
-      "min": 2.32,
-      "mid": 2.68,
-      "max": 3.04
+      "min": 2.11,
+      "mid": 2.44,
+      "max": 2.77
     },
     "cocoa_powder_trillion_idr": {
-      "min": 0.5,
-      "mid": 0.65,
-      "max": 0.81
+      "min": 0.45,
+      "mid": 0.6,
+      "max": 0.74
     }
   },
-  "fmcg_ecommerce_s1_2026": {
-    "source": "Compas.co.id & Databoks Katadata (Semester I 2026)",
-    "url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026",
-    "total_fmcg_trillion_idr": 88.4,
-    "fnb_trillion_idr": 20.6,
-    "other_fmcg_trillion_idr": 67.8,
-    "leader_platform": "Shopee"
+  "fmcg_ecommerce_2025": {
+    "total_fmcg_trillion_idr": 129.0,
+    "fnb_trillion_idr": 26.2,
+    "other_fmcg_trillion_idr": 102.8,
+    "s1_2025_fnb_trillion_idr": 13.6,
+    "source": "Compas.co.id (Full Year 2025)",
+    "url": "https://compas.co.id/"
   },
-  "hot_drinks_market_2026": {
-    "source": "Euromonitor International (via GII Research, proyeksi 2026)",
-    "url": "https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html",
-    "value_trillion_idr": 110.1
+  "kemenperin_grinding_2025": {
+    "tonnes": 422176,
+    "source": "Kementerian Perindustrian RI (2025)",
+    "url": "https://gemabisnis.com/indonesia-perkuat-posisi-sebagai-pusat-grinding-kakao-global/"
   },
-  "cocoa_ingredients_2026_projected": {
-    "source": "Market Research Future (proyeksi CAGR 2,83% dari baseline laporan)",
-    "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867",
-    "value_usd_m": 224.77,
-    "value_trillion_idr": 4.15,
-    "conversion_usdidr_ref": 18450
+  "cocoa_ingredients_2025": {
+    "value_usd_m": 218.58,
+    "value_trillion_idr": 3.67,
+    "conversion_usdidr_jisdor_2025": 16782,
+    "source": "Market Research Future (baseline aktual 2025)",
+    "url": "https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867"
   },
+  "kemendag_hr_biji_kakao_2025": [
+    {
+      "month": "2025-01",
+      "label": "Jan 25",
+      "usd_per_mt": 10549.59,
+      "src": "Kemendag RI (via Warta Ekonomi)",
+      "url": "https://wartaekonomi.co.id/read553919/harga-referensi-biji-kakao-per-januari-2025-meningkat-3637-persen-ini-penyebabnya",
+      "idr_per_kg": 177043
+    },
+    {
+      "month": "2025-02",
+      "label": "Feb 25",
+      "usd_per_mt": 11102.84,
+      "src": "Kemendag RI (via detikFinance)",
+      "url": "https://finance.detik.com/industri/d-7759489/harga-referensi-cpo-turun-di-februari-jadi-us-955-44-mt",
+      "idr_per_kg": 186328
+    },
+    {
+      "month": "2025-03",
+      "label": "Mar 25",
+      "usd_per_mt": 10394.87,
+      "src": "Kepmendag No. 219/2025 (via DDTC)",
+      "url": "https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/keputusan-menteri-perdagangan-219-tahun-2025",
+      "idr_per_kg": 174447
+    },
+    {
+      "month": "2025-04",
+      "label": "Apr 25",
+      "usd_per_mt": 8327.85,
+      "src": "Kemendag RI (via Antara Sulteng)",
+      "url": "https://sulteng.antaranews.com/berita/343909/harga-biji-kakao-mengalami-penurunan-akibat-musim-panen",
+      "idr_per_kg": 139758
+    },
+    {
+      "month": "2025-05",
+      "label": "Mei 25",
+      "usd_per_mt": 8383.76,
+      "src": "Kemendag RI (via Kontan)",
+      "url": "https://industri.kontan.co.id/news/harga-referensi-biji-kakao-mei-2025-naik-tipis-067-dibanding-bulan-sebelumnya",
+      "idr_per_kg": 140696
+    },
+    {
+      "month": "2025-06",
+      "label": "Jun 25",
+      "usd_per_mt": 9591.52,
+      "src": "Kemendag RI (rilis bulanan)",
+      "url": "",
+      "idr_per_kg": 160965
+    },
+    {
+      "month": "2025-07",
+      "label": "Jul 25",
+      "usd_per_mt": 9438.6,
+      "src": "Kepmendag No. 1552/2025",
+      "url": "https://peraturanpajak.com/2025/07/01/keputusan-menteri-perdagangan-republik-indonesia-nomor-1552-tahun-2025/",
+      "idr_per_kg": 158399
+    },
+    {
+      "month": "2025-08",
+      "label": "Agu 25",
+      "usd_per_mt": 8234.7,
+      "src": "Kemendag RI (via BCA Sekuritas)",
+      "url": "https://bcasekuritas.co.id/latest-news/news/harga-referensi-cpo-menguat-pada-periode-agustus-2025",
+      "idr_per_kg": 138195
+    },
+    {
+      "month": "2025-09",
+      "label": "Sep 25",
+      "usd_per_mt": 8174.73,
+      "src": "Kemendag RI (rilis bulanan)",
+      "url": "",
+      "idr_per_kg": 137188
+    },
+    {
+      "month": "2025-10",
+      "label": "Okt 25",
+      "usd_per_mt": 7458.83,
+      "src": "Kemendag RI (rilis bulanan)",
+      "url": "",
+      "idr_per_kg": 125174
+    },
+    {
+      "month": "2025-11",
+      "label": "Nov 25",
+      "usd_per_mt": 6374.8,
+      "src": "Kemendag RI (via BCA Sekuritas)",
+      "url": "https://bcasekuritas.co.id/en/latest-news/news/kemendag-suplai-naik-harga-biji-kakao-turun-145-persen",
+      "idr_per_kg": 106982
+    },
+    {
+      "month": "2025-12",
+      "label": "Des 25",
+      "usd_per_mt": 5977.46,
+      "src": "Kemendag RI (via Kontan)",
+      "url": "https://industri.kontan.co.id/news/harga-referensi-dan-harga-patokan-ekspor-biji-kakao-turun-6-pada-desember-2025",
+      "idr_per_kg": 100314
+    }
+  ],
   "shopee_price_benchmarks": [
     {
       "brand": "Chocolatos Drink",
@@ -131,7 +220,7 @@
       "servings": 10,
       "pack_min_idr": 16000,
       "pack_max_idr": 31000,
-      "note": "Sampel listing publik Shopee Indonesia 2026"
+      "note": "Sampel listing publik Shopee Indonesia 2025"
     },
     {
       "brand": "Delfi Hot Cocoa 3in1",
@@ -141,7 +230,7 @@
       "servings": 10,
       "pack_min_idr": 22000,
       "pack_max_idr": 40000,
-      "note": "Sampel listing publik Shopee Indonesia 2026"
+      "note": "Sampel listing publik Shopee Indonesia 2025"
     },
     {
       "brand": "Beng-Beng Drink",
@@ -151,7 +240,7 @@
       "servings": 10,
       "pack_min_idr": 27000,
       "pack_max_idr": 35000,
-      "note": "Sampel listing publik Shopee Indonesia 2026"
+      "note": "Sampel listing publik Shopee Indonesia 2025"
     },
     {
       "brand": "Cadbury Hot Chocolate 3in1",
@@ -161,7 +250,7 @@
       "servings": 14,
       "pack_min_idr": 55000,
       "pack_max_idr": 85000,
-      "note": "Sampel listing publik Shopee Indonesia 2026"
+      "note": "Sampel listing publik Shopee Indonesia 2025"
     },
     {
       "brand": "Van Houten Drinking Choc.",
@@ -242,70 +331,6 @@
       "pack_min_idr": 40000,
       "pack_max_idr": 55000,
       "note": "Pure cocoa repack toko bahan kue"
-    }
-  ],
-  "kakao_domestik_bappebti_2026": {
-    "source": "Bappebti Kemendag RI",
-    "url": "https://infoharga.bappebti.go.id/harga_komoditi_petani",
-    "min_idr_per_kg": 54500,
-    "mid_idr_per_kg": 54750,
-    "max_idr_per_kg": 55000,
-    "note": "Harga fisik biji kakao tingkat petani domestik (mis. Kendari/Sulawesi & sentra nasional)"
-  },
-  "kemendag_hr_biji_kakao_2026": [
-    {
-      "month": "2026-04",
-      "label": "Apr 26",
-      "usd_per_mt": 3190.63,
-      "hpe_usd_per_mt": null,
-      "source": "Kemendag RI (via BCA Sekuritas)",
-      "url": "https://bcasekuritas.co.id/latest-news/news/kemendag-surplus-pasokan-sebabkan-harga-biji-kakao-turun",
-      "idr_per_kg": 58867
-    },
-    {
-      "month": "2026-07",
-      "label": "Jul 26",
-      "usd_per_mt": 3969.56,
-      "hpe_usd_per_mt": 3646.0,
-      "source": "Kemendag RI",
-      "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
-      "idr_per_kg": 73238
-    },
-    {
-      "month": "2026-08",
-      "label": "Agu 26",
-      "usd_per_mt": 5424.96,
-      "hpe_usd_per_mt": 5064.0,
-      "source": "Kemendag RI (via Jawa Pos)",
-      "url": "https://radarsurabayabisnis.jawapos.com/industri-perdagangan/2608030002/harga-referensi-cpo-agustus-2026-turun-biji-kakao-melambung-tinggi",
-      "idr_per_kg": 100091
-    },
-    {
-      "month": "2026-09",
-      "label": "Sep 26",
-      "usd_per_mt": 5635.76,
-      "hpe_usd_per_mt": 5271.0,
-      "source": "Kemendag RI",
-      "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
-      "idr_per_kg": 103980
-    },
-    {
-      "month": "2026-11",
-      "label": "Nov 26",
-      "usd_per_mt": 5613.6,
-      "hpe_usd_per_mt": 5242.0,
-      "source": "Kemendag RI (via DDTC News)",
-      "url": "https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823759/harga-referensi-turun-tarif-bea-keluar-cpo-november-jadi-us124mt",
-      "idr_per_kg": 103571
-    },
-    {
-      "month": "2026-12",
-      "label": "Des 26",
-      "usd_per_mt": 5331.54,
-      "hpe_usd_per_mt": 4960.0,
-      "source": "Kemendag RI (via Antara News)",
-      "url": "https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao",
-      "idr_per_kg": 98367
     }
   ]
 }

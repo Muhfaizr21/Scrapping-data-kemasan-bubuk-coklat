@@ -1,35 +1,37 @@
 # Scrapping-data-kemasan-bubuk-coklat
 
-Dashboard interaktif dan dataset CSV **100% cakupan nasional Indonesia (2026)** perbandingan **Coklat Instan** vs **Coklat Bubuk Murni (non-susu)**, dilengkapi tabel sampel harga ritel daring Shopee Indonesia, harga biji kakao domestik **Bappebti & Kemendag RI**, serta alat olah data primer CSV/JSON. Seluruh data bursa luar negeri (`Yahoo Finance CC=F`) telah dihapus.
+Dashboard interaktif dan dataset CSV **tahun penuh 2025 (Jan–Des 2025)** cakupan **100% nasional Indonesia** untuk perbandingan **Coklat Instan** vs **Coklat Bubuk Murni (non-susu)**, lengkap dengan **12 bulan penuh Harga Referensi (HR) Biji Kakao Kemendag RI 2025**, volume grinding kakao **Kemenperin RI 2025**, nilai transaksi FMCG/F&B e-commerce **Compas.co.id 2025**, serta alat olah data primer CSV/JSON.
 
-## Download CSV Langsung
-- [`data/data_pembelian_coklat_2026.csv`](data/data_pembelian_coklat_2026.csv) — File gabungan lengkap dengan kolom `status_kredibilitas` dan `url_sumber`
-- [`data/volume_unit_coklat_2026.csv`](data/volume_unit_coklat_2026.csv) — Estimasi volume nasional (`ton`, `juta_kg`) & konversi kemasan turunan (`juta_renceng`, `juta_box`, `juta_pouch`)
-- [`data/harga_shopee_2026.csv`](data/harga_shopee_2026.csv) — Sampel rentang harga listing publik Shopee Indonesia 2026
-- [`data/harga_kakao_nasional_2026.csv`](data/harga_kakao_nasional_2026.csv) — Harga biji kakao tingkat petani domestik (**Bappebti**) & Harga Referensi nasional (**Kemendag RI 2026**)
+## Download CSV Langsung (2025)
+- [`data/data_pembelian_coklat_2025.csv`](data/data_pembelian_coklat_2025.csv) — File gabungan lengkap 2025 dengan kolom `status_kredibilitas` dan `url_sumber`
+- [`data/volume_unit_coklat_2025.csv`](data/volume_unit_coklat_2025.csv) — Estimasi volume nasional (`ton`, `juta_kg`), konversi kemasan turunan (`juta_renceng`, `juta_box`, `juta_pouch`), & grinding kakao Kemenperin 2025 (`422.176 ton`)
+- [`data/harga_shopee_2025.csv`](data/harga_shopee_2025.csv) — Sampel rentang harga listing publik Shopee Indonesia (acuan 2025)
+- [`data/harga_kakao_nasional_2025.csv`](data/harga_kakao_nasional_2025.csv) — Harga Referensi (HR) Biji Kakao **Kemendag RI — 12 bulan penuh Jan–Des 2025** (`Rp/kg` @JISDOR akhir 2025 `Rp16.782/USD`)
 - [`data/template_kosong.csv`](data/template_kosong.csv) — Template kosong untuk olah data primer milik sendiri
 
-## Daftar Pustaka Nasional (2026)
-1. **Compas.co.id & Databoks Katadata (26 Agustus 2026)** — *Penjualan FMCG di E-Commerce Indonesia Meningkat pada Semester I 2026* (`Rp88,4 T` total FMCG, `Rp20,6 T` F&B, Shopee memimpin).
-   - Databoks: https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/6a8e95e655bfe/penjualan-fmcg-di-e-commerce-indonesia-meningkat-pada-semester-i-2026
-   - Compas: https://compas.co.id/article/fmcg-e-commerce-tembus-88trilliun/
-2. **Bappebti Kementerian Perdagangan RI (2026)** — *Sistem Informasi Harga Komoditi Tingkat Petani — Biji Kakao* (`Rp54.500–55.000/kg`).
-   - https://infoharga.bappebti.go.id/harga_komoditi_petani
-3. **Kemendag RI (Apr–Des 2026)** — *Penetapan Harga Referensi (HR) & HPE Biji Kakao Indonesia 2026* (dikutip Antara News, DDTC News, Jawa Pos, BCA Sekuritas).
-   - Antara (Des 2026): https://www.antaranews.com/berita/5889615/panen-di-afrika-barat-picu-penurunan-harga-referensi-biji-kakao
-   - DDTC News (Nov 2026): https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823759/harga-referensi-turun-tarif-bea-keluar-cpo-november-jadi-us124mt
-   - Jawa Pos (Agu 2026): https://radarsurabayabisnis.jawapos.com/industri-perdagangan/2608030002/harga-referensi-cpo-agustus-2026-turun-biji-kakao-melambung-tinggi
-   - BCA Sekuritas (Apr 2026): https://bcasekuritas.co.id/latest-news/news/kemendag-surplus-pasokan-sebabkan-harga-biji-kakao-turun
-4. **Euromonitor International (via GII Research, 2026)** — *Hot Drinks in Indonesia* (`Rp110,1 T` proyeksi nilai ritel minuman panas nasional).
-   - https://www.giiresearch.com/report/eo2211407-hot-drinks-indonesia.html
-5. **IndexBox (2026)** — *Indonesia — Chocolate-Based Hot Drinks Market: Analysis, Forecast, Size, Trends and Insights* (estimasi sekunder pasar nasional `35.000–45.000 ton`).
-   - https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/
-6. **Market Research Future / MRFR** — *Indonesia Cocoa Ingredients Market Report* (estimasi sekunder & proyeksi industri Indonesia `±Rp4,15 T`).
+## Daftar Pustaka Nasional (2025)
+1. **Kementerian Perdagangan RI (Jan–Des 2025)** — *Penetapan Harga Referensi (HR) Biji Kakao Bulanan 2025* (12 bulan penuh; rata-rata `USD 8.667,50/MT` ≈ `Rp145.458/kg` @JISDOR akhir 2025 `Rp16.782`).
+   - Jan 2025 (`USD 10.549,59/MT`): https://wartaekonomi.co.id/read553919/harga-referensi-biji-kakao-per-januari-2025-meningkat-3637-persen-ini-penyebabnya
+   - Feb 2025 (`USD 11.102,84/MT`): https://finance.detik.com/industri/d-7759489/harga-referensi-cpo-turun-di-februari-jadi-us-955-44-mt
+   - Mar 2025 (`USD 10.394,87/MT`, Kepmendag 219/2025): https://perpajakan.ddtc.co.id/id/sumber-hukum/peraturan-pusat/keputusan-menteri-perdagangan-219-tahun-2025
+   - Apr 2025 (`USD 8.327,85/MT`): https://sulteng.antaranews.com/berita/343909/harga-biji-kakao-mengalami-penurunan-akibat-musim-panen
+   - Mei 2025 (`USD 8.383,76/MT`): https://industri.kontan.co.id/news/harga-referensi-biji-kakao-mei-2025-naik-tipis-067-dibanding-bulan-sebelumnya
+   - Jul 2025 (`USD 9.438,60/MT`, Kepmendag 1552/2025): https://peraturanpajak.com/2025/07/01/keputusan-menteri-perdagangan-republik-indonesia-nomor-1552-tahun-2025/
+   - Agu 2025 (`USD 8.234,70/MT`): https://bcasekuritas.co.id/latest-news/news/harga-referensi-cpo-menguat-pada-periode-agustus-2025
+   - Nov 2025 (`USD 6.374,80/MT`): https://bcasekuritas.co.id/en/latest-news/news/kemendag-suplai-naik-harga-biji-kakao-turun-145-persen
+   - Des 2025 (`USD 5.977,46/MT`): https://industri.kontan.co.id/news/harga-referensi-dan-harga-patokan-ekspor-biji-kakao-turun-6-pada-desember-2025
+2. **Kementerian Perindustrian RI (2025, via GemaBisnis)** — *Volume Pengolahan (Grinding) Kakao Nasional 2025 (`422.176 ton`)*.
+   - https://gemabisnis.com/indonesia-perkuat-posisi-sebagai-pusat-grinding-kakao-global/
+3. **Compas.co.id (Full Year 2025)** — *Total FMCG E-Commerce Indonesia (`Rp129 T`), kategori F&B (`Rp26,2 T`; S1 2025 `Rp13,6 T`)*.
+   - https://compas.co.id/
+4. **Bank Indonesia / StatsIndo (Des 2025)** — *Kurs JISDOR Akhir Tahun 2025 (`Rp16.782/USD`)*.
+   - https://www.statsindo.com/data/ekonomi/kurs-rupiah/
+5. **Market Research Future / MRFR (2025)** — *Indonesia Cocoa Ingredients Market Report* (`USD 218,58 jt` ≈ `Rp3,67 T`).
    - https://www.marketresearchfuture.com/reports/indonesia-cocoa-ingredients-market-48867
+6. **IndexBox (2025)** — *Indonesia — Chocolate-Based Hot Drinks Market* (estimasi sekunder nasional `35.000–45.000 ton`).
+   - https://www.indexbox.io/store/indonesia-chocolate-based-hot-drinks-market-analysis-forecast-size-trends-and-insights/
 
 ## Menjalankan Lokal
 ```bash
 open index.html
-# atau dengan server lokal untuk uji konektor API opsional:
-python3 server.py --port 8765
 ```
